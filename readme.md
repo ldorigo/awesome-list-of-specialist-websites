@@ -28,6 +28,8 @@ Note: For now, there are too few websites to be organized into sections. If this
 
 [No Stairs Please](https://nostairsplease.com/) - A weirdly specialized directory and interactive drive-time map of small, independent live-music venues across all 50 US states, DC, and British Columbia—documenting load-in details, stairs, stage setup, and house pull for touring DIY bands.
 
+[Prefectures Tea — Japanese Tea Tools Hub](https://www.prefecturestea.com/japanese-tea-tools) - Thirteen weirdly specific free browser tools devoted entirely to Japanese green tea: multi-steep brew timers by cultivar, matcha-to-water and latte ratio calculators, an 88-term tea tin kanji decoder, a daily tea-label kanji quiz, a caffeine higher-or-lower game, and a 100-year MAFF/MOF tea production explorer. Published by a specialty tea shop, with every tool free and usable without an account.
+
 ## Contribute
 
 Contributions welcome! Read the [contribution guidelines](contributing.md) first.

@@ -28,6 +28,8 @@ Note: For now, there are too few websites to be organized into sections. If this
 
 [No Stairs Please](https://nostairsplease.com/) - A weirdly specialized directory and interactive drive-time map of small, independent live-music venues across all 50 US states, DC, and British Columbia—documenting load-in details, stairs, stage setup, and house pull for touring DIY bands.
 
+[Health Vietnam](https://healthvietnam.com/) - A hyper-specialized bilingual directory of 134,700+ Vietnam medical facilities and 5,900+ public health insurance (BHYT) codes across 34 provinces, paired with 60 deterministic clinical/nutrition calculators, 52 health quizzes, and full public formula methodology dossiers.
+
 ## Contribute
 
 Contributions welcome! Read the [contribution guidelines](contributing.md) first.

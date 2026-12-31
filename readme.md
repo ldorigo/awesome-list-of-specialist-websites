@@ -28,7 +28,7 @@ Note: For now, there are too few websites to be organized into sections. If this
 
 [No Stairs Please](https://nostairsplease.com/) - A weirdly specialized directory and interactive drive-time map of small, independent live-music venues across all 50 US states, DC, and British Columbia—documenting load-in details, stairs, stage setup, and house pull for touring DIY bands.
 
-[Keypad Era](https://xianliflc.github.io/java_port_games/index.en.html) - A site about one thing: games from the days of phones with keypads, ported so you can play them again. I am the author.
+[Keypad Era](https://xianliflc.github.io/java_port_games/index.en.html) - A site about one thing: games from the days of phones with keypads, remastered in HD so you can play them again. I am the author.
 
 ## Contribute
 
